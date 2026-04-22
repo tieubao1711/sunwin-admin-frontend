@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100;
+}
+
+.input {
+  @apply w-full rounded-xl border border-slate-700 bg-slate-900 px-3 py-2 text-sm outline-none focus:border-sky-500;
+}
+
+.select {
+  @apply rounded-xl border border-slate-700 bg-slate-900 px-3 py-2 text-sm outline-none focus:border-sky-500;
+}
+
+.btn {
+  @apply rounded-xl bg-sky-600 px-4 py-2 text-sm font-medium text-white hover:bg-sky-500;
+}
+
+.card {
+  @apply rounded-2xl border border-slate-800 bg-slate-900/70 shadow-lg;
+}
+
+.th {
+  @apply px-4 py-3 text-left text-xs font-semibold uppercase tracking-wide text-slate-400;
+}
+
+.td {
+  @apply px-4 py-3 text-sm text-slate-200 align-top;
+}
